@@ -1,0 +1,11 @@
+﻿streamlit
+langchain
+langchain-core
+langchain-google-genai
+tavily-python
+trafilatura
+readability-lxml
+beautifulsoup4
+lxml
+requests
+python-dotenv
